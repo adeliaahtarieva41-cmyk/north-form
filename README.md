@@ -24,7 +24,7 @@
 - Рекомендации (Best Practices): 100 / 100
 - Поисковая оптимизация (SEO): 82 / 100
 
-# Lighthouse (Desktop)
+## Lighthouse (Desktop)
 Результаты:
 - Производительность (Performance): 60 / 100
 - Специальные возможности (Accessibility): 95 / 100
