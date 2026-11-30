@@ -3,10 +3,10 @@
 Учебный проект по макету "North / Form". 
 
 ## Технологий
-- **React**
-- **Vite**
-- **React Router DOM v6**
-- **CSS3**
+- React
+- Vite
+- React Router DOM v6
+- CSS3
 
 ## Установка и запуск
 1. git clone https://github.com/adeliaahtarieva41-cmyk/north-form.git
