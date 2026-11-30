@@ -17,15 +17,14 @@
 6. Сборка для продакшена: `npm run build`
    (готовые файлы появятся в папке dist)
 
-## Lighthouse (Mobile, режим разработки)
-# Mobile
+## Lighthouse (Mobile)
 Результаты:
 - Производительность (Performance): 54 / 100
 - Специальные возможности (Accessibility): 95 / 100
 - Рекомендации (Best Practices): 100 / 100
 - Поисковая оптимизация (SEO): 82 / 100
 
-# Desktop
+# Lighthouse (Desktop)
 Результаты:
 - Производительность (Performance): 60 / 100
 - Специальные возможности (Accessibility): 95 / 100
