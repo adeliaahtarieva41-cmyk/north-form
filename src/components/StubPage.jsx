@@ -1,10 +1,18 @@
-const StubPage = ({ title }) => {
+import './StubPage.css';
+
+const StubPage = ({ title, subtitle, children }) => {
   return (
-    <div style={{ padding: '80px 40px', maxWidth: 1400, margin: '0 auto' }}>
-      <h1 style={{ color: '#1a3c34', fontSize: 48, fontWeight: 800 }}>{title}</h1>
-      <p style={{ marginTop: 16, color: '#7a7a7a', fontSize: 16 }}>
-      </p>
-    </div>
+    <main className="stub-page">
+      <div className="stub-page__header">
+        <span className="stub-page__label">NORTH / FORM</span>
+        <h1 className="stub-page__title">{title}</h1>
+        <p className="stub-page__subtitle">{subtitle}</p>
+      </div>
+
+      <div className="stub-page__content">
+        {children}
+      </div>
+    </main>
   );
 };
 
